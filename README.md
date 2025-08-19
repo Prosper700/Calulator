@@ -34,5 +34,5 @@ If you have any feedback, please reach out to us at ezekielprosper777@gmail.com
 
 
 
-# Hi, I'm John! 👋
+
 
